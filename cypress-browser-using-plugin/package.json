@@ -8,6 +8,6 @@
     "cypress": "^10.8.0"
   },
   "dependencies": {
-    "sealights-cypress-plugin": "^2.0.17"
+    "sealights-cypress-plugin": "^2.0.157"
   }
 }
