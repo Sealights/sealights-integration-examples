@@ -26,7 +26,7 @@
     "react-dom": "^19.2.4"
   },
   "devDependencies": {
-    "@cypress/code-coverage": "^3.14.7",
+    "@cypress/code-coverage": "^4.1.4",
     "@vitejs/plugin-react-swc": "^4.2.3",
     "cypress": "^14.5.4",
     "sealights-cypress-plugin": "2.0.147",
